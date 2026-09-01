@@ -364,6 +364,40 @@ def update_item():
             fp.close()
 
         print()
+
+#====================Delete History===========================
+def view_delete_history():
+    print("=" * 45)
+    print("            DELETE HISTORY")
+    print("=" * 45)
+
+    fp = open("delete_history.csv", "a", newline="")
+    fp.close()
+
+    found = False
+
+    for row in csr:
+
+        found = True
+
+        print("-" * 45)
+        print("Item ID      :", row[0])
+        print("Item Name    :", row[1])
+        print("Category     :", row[2])
+        print("Location     :", row[3])
+        print("Date         :", row[4])
+        print("Status       :", row[5])
+        print("Reported By  :", row[6])
+        print("Deleted By   :", row[7])
+        print("Deleted Date :", row[8])
+        print("-" * 45)
+
+    fp.close()
+
+    if found == False :
+        print("Nod")
+
+
             
 #===================
 
