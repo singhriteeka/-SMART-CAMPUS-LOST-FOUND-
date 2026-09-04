@@ -1,2 +1,4 @@
-1001,watches,electric,school,29-10-2027,Lost,riteeka singh
-1001,watches,electric,college,31-07-2027,Claimed,Soumya Nayak
+Item ID,Item Name,Category,Description,Color,Brand,Model,Serial Number,Location,Latitude,Longitude,Date Time,Image Path,Identifying Details,Reported By,Status
+1001,watches,electric,,,,,,school,,,29-10-2027,,,riteeka singh,Lost
+1001,watches,electric,,,,,,college,,,31-07-2027,,,Soumya Nayak,Claimed
+R05L9N,wallet,personal,,,,,,library,,,03-9-26,,,kriti,Lost
